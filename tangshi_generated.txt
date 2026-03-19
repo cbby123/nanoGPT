@@ -1,0 +1,4 @@
+Overriding: out_dir = out-poemtext-char
+Overriding: device = cuda
+number of parameters: 29.94M
+No meta.pkl found, assuming GPT-2 encodings...

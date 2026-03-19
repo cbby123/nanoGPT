@@ -85,5 +85,5 @@ with torch.no_grad():
     with ctx:
         for k in range(num_samples):
             y = model.generate(x, max_new_tokens, temperature=temperature, top_k=top_k)
-            print(decode(y[0].tolist()))
+            print(decode(y[0].tolist()).encode('utf-8').decode('utf-8'))
             print('---------------')
